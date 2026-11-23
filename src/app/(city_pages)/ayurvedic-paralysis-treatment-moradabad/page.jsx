@@ -36,7 +36,7 @@ export const metadata = {
 
   alternates: {
     canonical:
-      "https://www.balpradaindia.com/ayurvedic-paralysis-treatment-in-moradabad",
+      "https://www.balpradaindia.com/ayurvedic-paralysis-treatment-moradabad",
   },
 
   openGraph: {
@@ -45,7 +45,7 @@ export const metadata = {
     description:
       "Looking for Ayurvedic paralysis treatment in Moradabad? Balprada offers supportive recovery care, physiotherapy, diet guidance and follow-up since 1991. Book OPD.",
     url:
-      "https://www.balpradaindia.com/ayurvedic-paralysis-treatment-in-moradabad",
+      "https://www.balpradaindia.com/ayurvedic-paralysis-treatment-moradabad",
     siteName: "Balprada India",
     locale: "en_IN",
     type: "website",

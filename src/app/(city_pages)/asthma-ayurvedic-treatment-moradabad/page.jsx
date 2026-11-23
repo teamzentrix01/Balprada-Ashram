@@ -36,7 +36,7 @@ export const metadata = {
 
   alternates: {
     canonical:
-      "https://www.balpradaindia.com/asthma-ayurvedic-treatment-in-moradabad",
+      "https://www.balpradaindia.com/asthma-ayurvedic-treatment-moradabad",
   },
 
   openGraph: {
@@ -44,7 +44,7 @@ export const metadata = {
     description:
       "Asthma ayurvedic treatment in Moradabad at Balprada since 1991. Supportive care for breathlessness, wheezing, cough with in-house medicines. Free OPD on 15th.",
     url:
-      "https://www.balpradaindia.com/asthma-ayurvedic-treatment-in-moradabad",
+      "https://www.balpradaindia.com/asthma-ayurvedic-treatment-moradabad",
     siteName: "Balprada India",
     locale: "en_IN",
     type: "website",

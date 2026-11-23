@@ -36,7 +36,7 @@ export const metadata = {
 
   alternates: {
     canonical:
-      "https://www.balpradaindia.com/nephrotic-syndrome-treatment-ayurvedic-in-moradabad",
+      "https://www.balpradaindia.com/nephrotic-syndrome-treatment-ayurvedic-moradabad",
   },
 
   openGraph: {
@@ -45,7 +45,7 @@ export const metadata = {
     description:
       "Looking for nephrotic syndrome treatment Ayurvedic in Moradabad? Balprada offers consultation, diet guidance, herbal medicines and follow-up since 1991.",
     url:
-      "https://www.balpradaindia.com/nephrotic-syndrome-treatment-ayurvedic-in-moradabad",
+      "https://www.balpradaindia.com/nephrotic-syndrome-treatment-ayurvedic-moradabad",
     siteName: "Balprada India",
     locale: "en_IN",
     type: "website",

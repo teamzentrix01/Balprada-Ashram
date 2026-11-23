@@ -42,7 +42,7 @@ export const metadata = {
     title: "Book Appointment at Balprada Ayurvedic Hospital | OPD Booking",
     description:
       "Book an appointment at Balprada Ayurvedic Hospital, Moradabad: online request, call or WhatsApp. OPD 10 AM to 2 PM, Sunday vaidya at Moradabad branch, free OPD on the 15th.",
-    url: "https://www.balpradaindia.com/book-appointment-balprada-ayurvedic-hospital",
+    url: "https://www.balpradaindia.com/book-appointment-at-balprada-ayurvedic-hospital",
     siteName: "Balprada India",
     locale: "en_IN",
     type: "website",

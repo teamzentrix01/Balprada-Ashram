@@ -36,7 +36,7 @@ export const metadata = {
 
   alternates: {
     canonical:
-      "https://www.balpradaindia.com/high-bp-treatment-ayurvedic-in-moradabad",
+      "https://www.balpradaindia.com/high-bp-treatment-ayurvedic-moradabad",
   },
 
   openGraph: {
@@ -45,7 +45,7 @@ export const metadata = {
     description:
       "Looking for high BP treatment Ayurvedic in Moradabad? Balprada offers consultation, stress and diet guidance, herbal care and monitoring since 1991. Book OPD.",
     url:
-      "https://www.balpradaindia.com/high-bp-treatment-ayurvedic-in-moradabad",
+      "https://www.balpradaindia.com/high-bp-treatment-ayurvedic-moradabad",
     siteName: "Balprada India",
     locale: "en_IN",
     type: "website",

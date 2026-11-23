@@ -36,7 +36,7 @@ export const metadata = {
 
   alternates: {
     canonical:
-      "https://www.balpradaindia.com/cervical-spondylosis-treatment-ayurvedic-in-moradabad",
+      "https://www.balpradaindia.com/cervical-spondylosis-treatment-ayurvedic-moradabad",
   },
 
   openGraph: {
@@ -45,7 +45,7 @@ export const metadata = {
     description:
       "Looking for cervical spondylosis treatment Ayurvedic in Moradabad? Balprada offers consultation, diet guidance, physiotherapy support and follow-up since 1991.",
     url:
-      "https://www.balpradaindia.com/cervical-spondylosis-treatment-ayurvedic-in-moradabad",
+      "https://www.balpradaindia.com/cervical-spondylosis-treatment-ayurvedic-moradabad",
     siteName: "Balprada India",
     locale: "en_IN",
     type: "website",

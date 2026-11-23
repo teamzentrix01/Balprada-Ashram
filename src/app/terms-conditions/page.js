@@ -9,12 +9,12 @@ export const metadata = {
     "Ayurvedic Hospital Terms of Use",
     "Balprada Website Terms",
   ],
-  alternates: { canonical: "https://www.balpradaindia.com/terms-and-conditions" },
+  alternates: { canonical: "https://www.balpradaindia.com/terms-conditions" },
   openGraph: {
     title: "Terms & Conditions | Balprada Ayurvedic Hospital",
     description:
       "Terms governing the use of Balprada Ayurvedic Hospital's website, OPD services, treatments, and product purchases.",
-    url: "https://www.balpradaindia.com/terms-and-conditions",
+    url: "https://www.balpradaindia.com/terms-conditions",
     type: "website",
     siteName: "Balprada Ayurvedic Hospital & Research Center",
   },

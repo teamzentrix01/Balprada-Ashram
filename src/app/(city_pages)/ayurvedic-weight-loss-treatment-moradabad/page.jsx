@@ -37,7 +37,7 @@ export const metadata = {
 
   alternates: {
     canonical:
-      "https://www.balpradaindia.com/ayurvedic-weight-loss-treatment-in-moradabad",
+      "https://www.balpradaindia.com/ayurvedic-weight-loss-treatment-moradabad",
   },
 
   openGraph: {
@@ -46,7 +46,7 @@ export const metadata = {
     description:
       "Ayurvedic weight loss treatment in Moradabad at Balprada since 1991. Safe, supervised obesity care with in-house medicines, diet and yoga. Free OPD on 15th.",
     url:
-      "https://www.balpradaindia.com/ayurvedic-weight-loss-treatment-in-moradabad",
+      "https://www.balpradaindia.com/ayurvedic-weight-loss-treatment-moradabad",
     siteName: "Balprada India",
     locale: "en_IN",
     type: "website",

@@ -37,7 +37,7 @@ export const metadata = {
 
   alternates: {
     canonical:
-      "https://www.balpradaindia.com/ayurvedic-skin-disease-treatment-in-moradabad",
+      "https://www.balpradaindia.com/ayurvedic-skin-disease-treatment-moradabad",
   },
 
   openGraph: {
@@ -46,7 +46,7 @@ export const metadata = {
     description:
       "Ayurvedic skin disease treatment in Moradabad at Balprada since 1991. Care for eczema, psoriasis, fungal and allergic skin problems. Free OPD on 15th.",
     url:
-      "https://www.balpradaindia.com/ayurvedic-skin-disease-treatment-in-moradabad",
+      "https://www.balpradaindia.com/ayurvedic-skin-disease-treatment-moradabad",
     siteName: "Balprada India",
     locale: "en_IN",
     type: "website",

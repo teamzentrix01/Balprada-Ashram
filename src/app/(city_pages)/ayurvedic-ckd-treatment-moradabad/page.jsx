@@ -36,7 +36,7 @@ export const metadata = {
 
   alternates: {
     canonical:
-      "https://www.balpradaindia.com/ayurvedic-ckd-treatment-in-moradabad",
+      "https://www.balpradaindia.com/ayurvedic-ckd-treatment-moradabad",
   },
 
   openGraph: {
@@ -45,7 +45,7 @@ export const metadata = {
     description:
       "Looking for Ayurvedic CKD treatment in Moradabad? Balprada offers consultation, diet guidance, herbal medicines and follow-up since 1991. Book OPD today.",
     url:
-      "https://www.balpradaindia.com/ayurvedic-ckd-treatment-in-moradabad",
+      "https://www.balpradaindia.com/ayurvedic-ckd-treatment-moradabad",
     siteName: "Balprada India",
     locale: "en_IN",
     type: "website",

@@ -37,7 +37,7 @@ export const metadata = {
 
   alternates: {
     canonical:
-      "https://www.balpradaindia.com/ayurvedic-infertility-treatment-in-moradabad",
+      "https://www.balpradaindia.com/infertility-treatment-moradabad-ayurvedic",
   },
 
   openGraph: {
@@ -46,7 +46,7 @@ export const metadata = {
     description:
       "Ayurvedic infertility treatment in Moradabad at Balprada since 1991. Private care for women and men with in-house medicines and diet guidance. Free OPD on 15th.",
     url:
-      "https://www.balpradaindia.com/ayurvedic-infertility-treatment-in-moradabad",
+      "https://www.balpradaindia.com/infertility-treatment-moradabad-ayurvedic",
     siteName: "Balprada India",
     locale: "en_IN",
     type: "website",

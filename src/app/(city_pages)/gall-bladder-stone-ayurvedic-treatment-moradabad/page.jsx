@@ -36,7 +36,7 @@ export const metadata = {
 
   alternates: {
     canonical:
-      "https://www.balpradaindia.com/gall-bladder-stone-ayurvedic-treatment-in-moradabad",
+      "https://www.balpradaindia.com/gall-bladder-stone-ayurvedic-treatment-moradabad",
   },
 
   openGraph: {
@@ -45,7 +45,7 @@ export const metadata = {
     description:
       "Seeking gall bladder stone Ayurvedic treatment in Moradabad? Balprada offers consultation, diet guidance, herbal care and follow-up since 1991. Book OPD.",
     url:
-      "https://www.balpradaindia.com/gall-bladder-stone-ayurvedic-treatment-in-moradabad",
+      "https://www.balpradaindia.com/gall-bladder-stone-ayurvedic-treatment-moradabad",
     siteName: "Balprada India",
     locale: "en_IN",
     type: "website",

@@ -36,7 +36,7 @@ export const metadata = {
 
   alternates: {
     canonical:
-      "https://www.balpradaindia.com/ayurvedic-thyroid-treatment-in-moradabad",
+      "https://www.balpradaindia.com/ayurvedic-thyroid-treatment-moradabad",
   },
 
   openGraph: {
@@ -45,7 +45,7 @@ export const metadata = {
     description:
       "Looking for Ayurvedic thyroid treatment in Moradabad? Balprada offers consultation, diet guidance, herbal care and thyroid profile testing since 1991. Book OPD.",
     url:
-      "https://www.balpradaindia.com/ayurvedic-thyroid-treatment-in-moradabad",
+      "https://www.balpradaindia.com/ayurvedic-thyroid-treatment-moradabad",
     siteName: "Balprada India",
     locale: "en_IN",
     type: "website",

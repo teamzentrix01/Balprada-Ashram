@@ -35,7 +35,7 @@ export const metadata = {
 
   alternates: {
     canonical:
-      "https://www.balpradaindia.com/ayurvedic-piles-treatment-in-moradabad",
+      "https://www.balpradaindia.com/piles-treatment-ayurvedic-moradabad",
   },
 
   openGraph: {
@@ -43,7 +43,7 @@ export const metadata = {
     description:
       "Ayurvedic piles (bawasir) treatment in Moradabad at Balprada since 1991. In-house herbal medicines, diet guidance & expert vaidyas. Free OPD on 15th monthly.",
     url:
-      "https://www.balpradaindia.com/ayurvedic-piles-treatment-in-moradabad",
+      "https://www.balpradaindia.com/piles-treatment-ayurvedic-moradabad",
     siteName: "Balprada India",
     locale: "en_IN",
     type: "website",

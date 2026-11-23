@@ -36,7 +36,7 @@ export const metadata = {
 
   alternates: {
     canonical:
-      "https://www.balpradaindia.com/kidney-failure-ayurvedic-treatment-in-moradabad",
+      "https://www.balpradaindia.com/kidney-failure-ayurvedic-cure-moradabad",
   },
 
   openGraph: {
@@ -45,7 +45,7 @@ export const metadata = {
     description:
       "Seeking kidney failure Ayurvedic care in Moradabad? Balprada offers consultation, diet guidance, herbal medicines and follow-up since 1991. Book your OPD.",
     url:
-      "https://www.balpradaindia.com/kidney-failure-ayurvedic-treatment-in-moradabad",
+      "https://www.balpradaindia.com/kidney-failure-ayurvedic-cure-moradabad",
     siteName: "Balprada India",
     locale: "en_IN",
     type: "website",

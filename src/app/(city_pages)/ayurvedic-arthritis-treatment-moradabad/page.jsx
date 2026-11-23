@@ -36,7 +36,7 @@ export const metadata = {
 
   alternates: {
     canonical:
-      "https://www.balpradaindia.com/ayurvedic-arthritis-treatment-in-moradabad",
+      "https://www.balpradaindia.com/ayurvedic-arthritis-treatment-moradabad",
   },
 
   openGraph: {
@@ -45,7 +45,7 @@ export const metadata = {
     description:
       "Looking for Ayurvedic arthritis treatment in Moradabad? Balprada offers consultation, diet guidance, physiotherapy support and follow-up since 1991. Book OPD.",
     url:
-      "https://www.balpradaindia.com/ayurvedic-arthritis-treatment-in-moradabad",
+      "https://www.balpradaindia.com/ayurvedic-arthritis-treatment-moradabad",
     siteName: "Balprada India",
     locale: "en_IN",
     type: "website",
