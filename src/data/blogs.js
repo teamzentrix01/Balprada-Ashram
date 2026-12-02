@@ -5967,7 +5967,7 @@ export const blogs = [
 },
 
 {
-  id: 24,
+  id: 23,
   slug: "foods-that-strain-the-kidneys-in-ayurveda",
   title: "Foods That Strain the Kidneys in Ayurveda",
   subtitle: "Learn which foods Ayurveda says burden the kidneys, what modern renal care adds, and kidney-friendly swaps for your kitchen. Consult your doctor first.",
@@ -6229,7 +6229,7 @@ export const blogs = [
 },
 
 {
-  id: 25,
+  id: 24,
   slug: "best-ayurvedic-drinks-for-daily-health",
   title: "Best Ayurvedic Drinks for Daily Health | Balprada Bilari",
   subtitle: "Explore simple Ayurvedic drinks like warm water, jeera water and takra, who should take care, and when to ask a doctor. Guidance from Balprada Hospital, Bilari.",
@@ -6559,7 +6559,7 @@ export const blogs = [
 },
 
 {
-  id: 26,
+  id: 25,
   slug: "viruddha-ahara-food-combinations-to-avoid",
   title: "Viruddha Ahara: Food Combinations to Avoid",
   subtitle: "Learn what Viruddha Ahara means in Ayurveda, which incompatible food combinations to avoid, and how to eat wisely for better digestion. Tips from Balprada.",
@@ -6786,7 +6786,7 @@ export const blogs = [
 },
 
 {
-  id: 27,
+  id: 26,
   slug: "ayurvedic-tips-for-better-sleep",
   title: "Ayurvedic Tips for Better Sleep & Night Routine",
   subtitle: "Struggling to sleep? Explore Ayurvedic tips for better sleep, from a calming evening routine and diet to herbs and oil massage, shared by Balprada's vaidyas.",
@@ -7046,7 +7046,7 @@ export const blogs = [
 },
 
 {
-  id: 28,
+  id: 27,
   slug: "ayurvedic-habits-for-healthy-blood-sugar",
   title: "Ayurvedic Habits for Healthy Blood Sugar Levels",
   subtitle: "Discover Ayurvedic habits for healthy blood sugar, from mindful meals and movement to bitter foods and herbs, with guidance from Balprada's Ayurvedic doctors.",
@@ -7328,7 +7328,7 @@ export const blogs = [
 },
 
 {
-  id: 29,
+  id: 28,
   slug: "dos-and-donts-during-ayurvedic-treatment",
   title: "Dos and Don'ts for Patients During Ayurvedic Treatment",
   subtitle: "Starting Ayurvedic treatment? Learn the key dos and don'ts for patients, from diet and medicines to routine and follow-ups, with guidance from Balprada.",
