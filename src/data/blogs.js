@@ -1455,12 +1455,6 @@ export const blogs = [
           { type: "bullets", items: [
             "Brain fog, poor focus, sleepiness and low motivation.",
             "A feeling of mental heaviness or a low mood."
-          ]},
-          { type: "subheading", text: "Important Note" },
-          { type: "bullets", items: [
-            "These symptoms can also be caused by many medical conditions.",
-            "Do not decide on your own that Ama is the reason.",
-            "Get a proper check-up, especially if symptoms are severe or last for long."
           ]}
         ]
       },
@@ -6064,7 +6058,6 @@ export const blogs = [
           { type: "bullets", items: [
             "<strong>Why it matters:</strong> Very high protein intake increases the filtering load, especially if kidney function is already reduced.",
             "<strong>Ayurvedic angle:</strong> heavy, hard-to-digest foods are said to increase kapha and ama.",
-            "<strong>Note:</strong> Protein needs vary widely. Dialysis patients often need more, so follow your dietitian&apos;s advice."
           ]},
           { type: "subheading", text: "5. Deep-Fried and Very Oily Food" },
           { type: "bullets", items: [
@@ -6076,7 +6069,6 @@ export const blogs = [
           { type: "bullets", items: [
             "<strong>Why it matters:</strong> If your kidneys cannot clear potassium, levels can rise to unsafe levels, which may affect the heart.",
             "<strong>Common culprits:</strong> potatoes, tomatoes, spinach, bananas, oranges, coconut water and dried fruits.",
-            "<strong>Note:</strong> These are healthy for most people. They are restricted only when your reports show a need."
           ]},
           { type: "subheading", text: "7. High-Phosphorus Foods (When Restricted)" },
           { type: "bullets", items: [
@@ -6560,6 +6552,1291 @@ export const blogs = [
       card: "summary_large_image",
       title: "Best Ayurvedic Drinks for Daily Health | Balprada Bilari",
       description: "Explore simple Ayurvedic drinks like warm water, jeera water and takra, who should take care, and when to ask a doctor. Guidance from Balprada Hospital, Bilari.",
+      images: ["/icon.png"]
+    },
+    icons: { icon: "/icon.png" }
+  }
+},
+
+{
+  id: 26,
+  slug: "viruddha-ahara-food-combinations-to-avoid",
+  title: "Viruddha Ahara: Food Combinations to Avoid",
+  subtitle: "Learn what Viruddha Ahara means in Ayurveda, which incompatible food combinations to avoid, and how to eat wisely for better digestion. Tips from Balprada.",
+  category: "Ayurveda | Diet & Lifestyle",
+  author: "Balprada Ayurvedic Hospital Team",
+  date: "2026-12-02",
+  readTime: "8 min read",
+  image: "https://res.cloudinary.com/hiu9gggc/image/upload/v1796196929/viruddha-ahara-food-combinations-to-avoid.jpg",
+  content: "Viruddha Ahara means incompatible food combinations in Ayurveda. Understand its meaning, common pairs to avoid like milk and fish or heated honey, and how to eat for better digestion.",
+  tags: [
+    "Viruddha Ahara",
+    "Viruddha Ahara Meaning",
+    "Incompatible Food Combinations",
+    "Food Combinations to Avoid",
+    "Ayurvedic Food Combining",
+    "Milk and Fish Together",
+    "Honey and Ghee Equal Quantity",
+    "Curd at Night Ayurveda",
+    "Ama in Ayurveda",
+    "Agni and Digestion",
+    "Ayurvedic Diet for Digestion",
+    "Charaka Samhita Diet",
+    "Ayurvedic Hospital Moradabad",
+    "Balprada Ayurvedic Hospital"
+  ],
+
+  fullContent: {
+    introduction: "Have you ever felt heavy, bloated or sluggish after a meal that looked perfectly healthy? In Ayurveda, the cause may not be the food itself but the way foods were combined. This idea is called Viruddha Ahara, or incompatible diet. This guide explains what it means, which food combinations to avoid, and how to eat in a way that supports digestion.",
+
+    sections: [
+      
+
+      {
+        heading: "What Is Viruddha Ahara in Ayurveda?",
+        content: [
+          { type: "subheading", text: "Meaning of Viruddha Ahara" },
+          { type: "bullets", items: [
+            "<strong>Viruddha</strong> means opposite or incompatible, and <strong>Ahara</strong> means food.",
+            "Viruddha Ahara refers to foods that are unsuitable together, or unsuitable in a given season, quantity, preparation or condition.",
+            "Classical texts such as the Charaka Samhita discuss it in detail."
+          ]},
+          { type: "subheading", text: "Why Ayurveda Cautions Against It" },
+          { type: "bullets", items: [
+            "Ayurveda describes digestion through <strong>agni</strong>, the digestive fire.",
+            "Incompatible meals are believed to weaken agni and create <strong>ama</strong>, an undigested residue linked to heaviness and imbalance.",
+            "Over time, repeated incompatible eating is said to disturb the doshas (Vata, Pitta and Kapha) and affect the body&#39;s tissues.",
+          ]}
+        ]
+      },
+
+      {
+        heading: "Common Viruddha Ahara Food Combinations to Avoid",
+        content: [
+          { type: "subheading", text: "Milk-Based Combinations" },
+          { type: "bullets", items: [
+            "<strong>Milk and fish:</strong> one of the most frequently cited incompatible pairs, because of their opposite potencies.",
+            "<strong>Milk and sour or citrus fruits:</strong> lemon, orange and pineapple with milk are traditionally avoided.",
+            "<strong>Milk and banana:</strong> often advised against, especially for people with weak digestion or frequent mucus.",
+            "<strong>Milk and melon:</strong> melons digest quickly and are best eaten alone.",
+            "<strong>Milk with salty or fermented foods:</strong> milk is better taken with sweet, mild foods.",
+            "<strong>Milk and radish:</strong> a traditional example of an incompatible combination."
+          ]},
+          { type: "subheading", text: "Honey and Ghee Combinations" },
+          { type: "bullets", items: [
+            "<strong>Heated honey:</strong> Ayurveda advises against cooking honey or adding it to boiling water.",
+            "<strong>Honey and ghee in equal quantities by weight:</strong> classically listed as incompatible. Unequal proportions are the traditional norm.",
+            "<strong>Honey in very hot tea or milk:</strong> let drinks cool to a warm temperature before adding honey."
+          ]},
+          { type: "subheading", text: "Fruit Combinations" },
+          { type: "bullets", items: [
+            "<strong>Melon with other foods:</strong> eat melon on its own, with a gap before or after meals.",
+            "<strong>Fruit immediately after a heavy meal:</strong> this can slow digestion, so keep a gap.",
+            "<strong>Sour fruits with milk or curd:</strong> avoid mixing them in a single serving."
+          ]},
+          { type: "subheading", text: "Curd (Dahi) Combinations" },
+          { type: "bullets", items: [
+            "<strong>Curd at night:</strong> traditionally avoided because it is heavy and may increase mucus.",
+            "<strong>Heated curd:</strong> cooking or reheating curd is considered unsuitable.",
+            "<strong>Curd with fish or meat:</strong> listed in classical and traditional guidance as a poor pairing.",
+            "<strong>Curd in the rainy season and in spring:</strong> many Ayurvedic practitioners suggest limiting it."
+          ]},
+          { type: "subheading", text: "Other Traditional Examples" },
+          { type: "bullets", items: [
+            "<strong>Hot and cold together:</strong> cold drinks or ice cream right after a hot, heavy meal.",
+            "<strong>Leftover or stale food:</strong> fresh, warm, freshly cooked meals are preferred.",
+            "<strong>Too many heavy foods in one meal:</strong> fried foods, sweets, dairy and meat together overload digestion."
+          ]}
+        ]
+      },
+
+      {
+        heading: "Types of Viruddha Ahara Explained",
+        content: [
+          { type: "paragraph", text: "Classical texts describe many types. Understanding a few helps you apply the idea beyond a simple list of pairs." },
+          { type: "bullets", items: [
+            "<strong>Samyoga viruddha (combination):</strong> two foods that do not suit each other, such as milk and fish.",
+            "<strong>Kala viruddha (time or season):</strong> eating cooling foods in cold weather, or heating foods in peak summer.",
+            "<strong>Matra viruddha (quantity):</strong> wrong proportions, such as honey and ghee in equal amounts.",
+            "<strong>Samskara viruddha (preparation):</strong> foods that become unsuitable once cooked in a particular way, such as heated honey.",
+            "<strong>Virya viruddha (potency):</strong> mixing foods with opposite hot and cold energies.",
+            "<strong>Agni viruddha (digestive capacity):</strong> heavy meals when your digestion is weak, or very light meals when it is strong.",
+            "<strong>Krama viruddha (order):</strong> eating in the wrong order, such as drinking water or eating sweets at the wrong time of the meal.",
+            "<strong>Satmya viruddha (habit):</strong> food that does not suit your habitual diet or constitution."
+          ]}
+        ]
+      },
+
+      {
+        heading: "Signs Your Diet May Be Out of Balance",
+        content: [
+          { type: "bullets", items: [
+            "Regular bloating, gas or a heavy feeling after meals",
+            "Acidity or burning sensation",
+            "Sluggishness or sleepiness after eating",
+            "Irregular bowel movements",
+            "Skin concerns that seem to follow certain meals"
+          ]},
+          { type: "paragraph", text: "Important: these symptoms can have many causes. Persistent symptoms need proper medical evaluation, not self-diagnosis." }
+        ]
+      },
+
+      {
+        heading: "How to Practice Compatible Eating",
+        content: [
+          { type: "subheading", text: "Simple Everyday Habits" },
+          { type: "bullets", items: [
+            "Eat freshly prepared, warm food whenever possible.",
+            "Eat only when you are genuinely hungry, and allow the previous meal to digest first.",
+            "Choose seasonal and local foods, which suit your surroundings.",
+            "Keep meals simple, with fewer ingredients that suit each other.",
+            "Eat in a calm setting and chew well."
+          ]},
+          { type: "subheading", text: "Digestion-Friendly Kitchen Tips" },
+          { type: "bullets", items: [
+            "Use digestive spices such as ginger, cumin, fennel, coriander and turmeric.",
+            "Take milk warm, on its own or with dates or cardamom.",
+            "Eat fruit alone, a gap away from main meals.",
+            "Add honey only after food or drink has cooled to a lukewarm temperature.",
+            "Prefer buttermilk (takra) with spices to plain curd, especially at lunch."
+          ]}
+        ]
+      },
+
+      {
+        heading: "Quick Reference: Avoid and Better Alternatives",
+        content: [
+          { type: "bullets", items: [
+            "<strong>Avoid:</strong> milk and fish. <strong>Try:</strong> fish with lightly spiced vegetables, and milk separately at another time.",
+            "<strong>Avoid:</strong> banana milkshake. <strong>Try:</strong> ripe banana alone, or warm milk with dates.",
+            "<strong>Avoid:</strong> honey in boiling water. <strong>Try:</strong> honey in lukewarm water.",
+            "<strong>Avoid:</strong> curd at dinner. <strong>Try:</strong> spiced buttermilk at lunch.",
+            "<strong>Avoid:</strong> cold drinks with a hot meal. <strong>Try:</strong> warm or room-temperature water.",
+            "<strong>Avoid:</strong> fruit salad after a heavy meal. <strong>Try:</strong> fruit as a mid-morning or evening snack."
+          ]}
+        ]
+      },
+
+      {
+        heading: "When to Seek Personalized Guidance",
+        content: [
+          { type: "bullets", items: [
+            "Everyone&#39;s constitution (prakriti) and digestion differ, so general lists only go so far.",
+            "If you have ongoing digestive discomfort, a trained Ayurvedic doctor can review your diet, lifestyle and history together.",
+            "At Balprada Ayurvedic Hospital &amp; Research Center, Moradabad, our vaidyas offer consultations covering liver and digestive care, diet planning and Panchakarma therapies.",
+            "Explore our organic food range for fresh, simple ingredients to build compatible meals.",
+            "Free OPD is available on the 15th of every month. Book an appointment by phone or WhatsApp."
+          ]},
+          { type: "paragraph", text: "🔗 <strong>Book a consultation:</strong> <a href='https://www.balpradaindia.com/contact' style='color:#2563eb;'>balpradaindia.com/contact</a>" }
+        ]
+      },
+
+      {
+        heading: "Key Takeaways",
+        content: [
+          { type: "bullets", items: [
+            "Viruddha Ahara means eating incompatible foods, or eating in an incompatible way.",
+            "Commonly cited pairs to avoid include milk with fish or sour fruits, heated honey, honey and ghee in equal amounts, and curd at night.",
+            "Season, quantity, preparation and your own digestion matter as much as the pairing.",
+            "Fresh, warm, simple meals with digestive spices are a safe starting point.",
+            "Seek personalized guidance for persistent symptoms."
+          ]}
+        ]
+      }
+    ]
+  },
+
+  faqs: [
+    {
+      question: "Is Viruddha Ahara the same as food allergy?",
+      answer: "No. Viruddha Ahara is a traditional Ayurvedic concept about compatibility. A food allergy is an immune reaction that needs medical diagnosis."
+    },
+    {
+      question: "Do I need to avoid every combination strictly?",
+      answer: "Not necessarily. Ayurveda considers your digestion, constitution, season and routine. Occasional exceptions are common, and the aim is awareness, not fear of food."
+    },
+    {
+      question: "Can I follow these tips if I have a health condition?",
+      answer: "Check with your doctor first. Diet changes should complement, not replace, medical treatment for conditions such as diabetes, kidney or liver disease."
+    }
+  ],
+
+  metaTags: {
+    title: "Viruddha Ahara: Food Combinations to Avoid | Balprada",
+    description: "Learn what Viruddha Ahara means in Ayurveda, which incompatible food combinations to avoid, and how to eat wisely for better digestion. Tips from Balprada.",
+    keywords: "viruddha ahara, viruddha ahara meaning, incompatible food combinations, food combinations to avoid, Ayurvedic food combining, wrong food combinations in Ayurveda, milk and fish together, milk and banana Ayurveda, honey and ghee equal quantity, heated honey Ayurveda, curd at night Ayurveda, Ayurvedic diet rules, Ayurvedic diet for digestion, ama in Ayurveda, agni and digestion, foods not to eat together, Charaka Samhita diet, Ayurvedic hospital Moradabad, Ayurvedic doctor consultation, healthy eating habits Ayurveda, Ayurvedic lifestyle tips, Balprada Ayurvedic hospital",
+    alternates: {
+      canonical: "https://www.balpradaindia.com/blog/viruddha-ahara-food-combinations-to-avoid"
+    },
+    openGraph: {
+      type: "article",
+      url: "https://www.balpradaindia.com/blog/viruddha-ahara-food-combinations-to-avoid",
+      title: "Viruddha Ahara: Food Combinations to Avoid | Balprada",
+      description: "Learn what Viruddha Ahara means in Ayurveda, which incompatible food combinations to avoid, and how to eat wisely for better digestion. Tips from Balprada.",
+      images: [{ url: "/icon.png", width: 1200, height: 630, alt: "Viruddha Ahara: Food Combinations to Avoid — Balprada Ayurvedic Hospital" }]
+    },
+    twitter: {
+      card: "summary_large_image",
+      title: "Viruddha Ahara: Food Combinations to Avoid | Balprada",
+      description: "Learn what Viruddha Ahara means in Ayurveda, which incompatible food combinations to avoid, and how to eat wisely for better digestion. Tips from Balprada.",
+      images: ["/icon.png"]
+    },
+    icons: { icon: "/icon.png" }
+  }
+},
+
+{
+  id: 27,
+  slug: "ayurvedic-tips-for-better-sleep",
+  title: "Ayurvedic Tips for Better Sleep & Night Routine",
+  subtitle: "Struggling to sleep? Explore Ayurvedic tips for better sleep, from a calming evening routine and diet to herbs and oil massage, shared by Balprada's vaidyas.",
+  category: "Ayurveda | Sleep & Lifestyle",
+  author: "Balprada Ayurvedic Hospital Team",
+  date: "2026-12-02",
+  readTime: "8 min read",
+  image: "https://res.cloudinary.com/hiu9gggc/image/upload/v1796196915/ayurvedic-tips-for-better-sleep.jpg",
+  content: "Ayurveda treats sleep (nidra) as a pillar of health. Learn Ayurvedic tips for better sleep: night routine, diet, oil massage, pranayama, herbs and a sleep-friendly bedroom.",
+  tags: [
+    "Ayurvedic Tips for Better Sleep",
+    "Ayurveda for Sleep",
+    "Natural Sleep Remedies",
+    "Ayurvedic Night Routine",
+    "Nidra in Ayurveda",
+    "Ayurvedic Remedies for Insomnia",
+    "How to Sleep Better Naturally",
+    "Vata Imbalance and Sleep",
+    "Ashwagandha for Sleep",
+    "Brahmi for Sleep",
+    "Abhyanga Before Bed",
+    "Shirodhara for Sleep",
+    "Yoga Nidra",
+    "Ayurvedic Bedtime Routine",
+    "Balprada Ayurvedic Hospital"
+  ],
+
+  fullContent: {
+    introduction: "Tossing and turning at night, or waking up tired even after a full night in bed? You are not alone. Ayurveda treats sleep, called nidra, as one of the three pillars of health, along with food (ahara) and disciplined living. This guide shares simple Ayurvedic tips for better sleep, covering routine, diet, oil massage, breathing, herbs and your sleeping space.",
+
+    sections: [
+      
+      {
+        heading: "How Ayurveda Understands Sleep",
+        content: [
+          { type: "subheading", text: "Nidra as a Pillar of Health" },
+          { type: "bullets", items: [
+            "Classical Ayurvedic texts say that good sleep supports strength, mental clarity and a healthy digestive fire.",
+            "Poor or irregular sleep is traditionally linked to imbalance in the body and mind."
+          ]},
+          { type: "subheading", text: "Doshas and Sleep" },
+          { type: "bullets", items: [
+            "<strong>Vata:</strong> when Vata is high, the mind turns restless and light, which often shows up as trouble falling asleep or waking at night.",
+            "<strong>Pitta:</strong> an overheated, overactive mind or body can cause waking in the early hours, often between 2 and 4 a.m.",
+            "<strong>Kapha:</strong> excess Kapha may bring heavy, sluggish sleep and difficulty waking up.",
+          ]}
+        ]
+      },
+
+      {
+        heading: "Build an Ayurvedic Night Routine",
+        content: [
+          { type: "subheading", text: "Follow the Natural Rhythm of the Day" },
+          { type: "bullets", items: [
+            "Ayurveda divides the day into dosha-dominant periods. The evening hours before about 10 p.m. are linked to Kapha, which favors heaviness and rest.",
+            "Try to be in bed by around 10 p.m. If you stay up later, a second wind of alertness (Pitta time) can set in.",
+            "Wake at a consistent time, ideally before or near sunrise, and avoid sleeping in on weekends."
+          ]},
+          { type: "subheading", text: "Wind Down for 60 Minutes" },
+          { type: "bullets", items: [
+            "Dim the lights in your home after sunset.",
+            "Switch off phones, laptops and television at least an hour before bed.",
+            "Choose calming activities such as light reading, gentle stretching or quiet music.",
+            "Keep the evening calm. Avoid heated arguments, stressful work or upsetting news."
+          ]}
+        ]
+      },
+
+      {
+        heading: "Eat for Better Sleep",
+        content: [
+          { type: "subheading", text: "Dinner Habits" },
+          { type: "bullets", items: [
+            "Eat dinner early, ideally two to three hours before bed, so digestion is settled by sleep time.",
+            "Keep dinner light, warm and freshly cooked. Khichdi, soups and cooked vegetables are traditional choices.",
+            "Avoid heavy, oily, fried or very spicy food at night.",
+            "Skip raw salads and cold foods late in the evening if your digestion is weak."
+          ]},
+          { type: "subheading", text: "Soothing Evening Drinks" },
+          { type: "bullets", items: [
+            "<strong>Warm milk:</strong> a traditional bedtime drink. Some people add a small pinch of nutmeg or cardamom.",
+            "<strong>Herbal infusions:</strong> chamomile, fennel or cumin-coriander-fennel water are gentle choices.",
+            "Avoid tea, coffee and cola after mid-afternoon. Caffeine can stay in your system for hours.",
+          ]}
+        ]
+      },
+
+      {
+        heading: "Use Oil Massage and Self-Care",
+        content: [
+          { type: "subheading", text: "Abhyanga (Warm Oil Massage)" },
+          { type: "bullets", items: [
+            "Gently massage warm sesame or other suitable oil over the body, either before bathing or in the evening.",
+            "Ayurveda considers it grounding and calming, especially for Vata-type restlessness.",
+            "Use light, slow strokes and rinse or wipe off the excess before bed."
+          ]},
+          { type: "subheading", text: "Padabhyanga (Foot Massage)" },
+          { type: "bullets", items: [
+            "Massage warm oil or ghee into the soles of the feet for five to ten minutes before sleep.",
+            "Wear clean cotton socks afterward to keep the feet warm and protect the bedding."
+          ]},
+          { type: "subheading", text: "Head and Scalp Care" },
+          { type: "bullets", items: [
+            "Gentle scalp massage with a light oil can help you relax.",
+            "Avoid oiling the head if you have a cold, congestion or fever."
+          ]}
+        ]
+      },
+
+      {
+        heading: "Calm the Mind with Yoga, Pranayama and Meditation",
+        content: [
+          { type: "subheading", text: "Gentle Evening Yoga" },
+          { type: "bullets", items: [
+            "<strong>Legs-up-the-wall pose (Viparita Karani):</strong> rest for a few minutes to release tension in the legs.",
+            "<strong>Child&#39;s pose and forward bends:</strong> these support a quiet, inward-turning mood.",
+            "Avoid vigorous exercise late in the evening."
+          ]},
+          { type: "subheading", text: "Breathing Practices (Pranayama)" },
+          { type: "bullets", items: [
+            "<strong>Nadi Shodhana (alternate nostril breathing):</strong> traditionally used to balance the mind. Practise gently for five minutes.",
+            "<strong>Bhramari (humming bee breath):</strong> the soft humming sound can ease a busy mind.",
+            "Breathe slowly and never force the breath. If you have a heart or respiratory condition, check with your doctor first."
+          ]},
+          { type: "subheading", text: "Meditation and Yoga Nidra" },
+          { type: "bullets", items: [
+            "Yoga nidra is a guided relaxation practice done lying down.",
+            "Even ten minutes of quiet sitting before bed can settle racing thoughts.",
+            "A simple gratitude or body-scan practice can shift your focus away from tomorrow&#39;s worries."
+          ]}
+        ]
+      },
+
+      {
+        heading: "Ayurvedic Herbs Traditionally Used for Sleep",
+        content: [
+          { type: "bullets", items: [
+            "<strong>Ashwagandha:</strong> traditionally used as a rasayana for stress and vitality.",
+            "<strong>Brahmi:</strong> associated with calm and mental clarity.",
+            "<strong>Jatamansi:</strong> used in classical formulations to quiet the mind.",
+            "<strong>Shankhapushpi:</strong> traditionally used as a nervine tonic."
+          ]},
+          { type: "paragraph", text: "Important: do not start herbs on your own. Dose, quality and suitability depend on your constitution and health. Pregnant women, people on regular medication and those with thyroid, blood pressure or other conditions must consult a qualified doctor first." }
+        ]
+      },
+
+      {
+        heading: "Create a Sleep-Friendly Bedroom",
+        content: [
+          { type: "bullets", items: [
+            "Keep the room dark, quiet and comfortably cool.",
+            "Use clean, breathable cotton bedding.",
+            "Keep gadgets, work files and clutter out of the bedroom.",
+            "Many traditions suggest sleeping with the head toward the south or east, which some people find settling. This is a traditional belief, so follow it if it feels comfortable.",
+            "Use a soft lamp or dim light instead of bright overhead lighting at night."
+          ]}
+        ]
+      },
+
+      {
+        heading: "Daily Habits That Support Better Sleep",
+        content: [
+          { type: "subheading", text: "During the Day" },
+          { type: "bullets", items: [
+            "Get natural sunlight in the morning.",
+            "Move your body regularly with walking, yoga or light exercise.",
+            "Eat meals at regular times, with the largest meal at midday."
+          ]},
+          { type: "subheading", text: "Things to Limit" },
+          { type: "bullets", items: [
+            "<strong>Daytime naps:</strong> keep them short, or skip them if they disturb your night.",
+            "<strong>Late-night screen time:</strong> blue light and constant stimulation keep the mind alert.",
+            "<strong>Overeating or heavy late dinners:</strong> these are a common cause of restless nights.",
+            "<strong>Stress carried into bed:</strong> try writing tomorrow&#39;s to-do list earlier in the evening."
+          ]}
+        ]
+      },
+
+      {
+        heading: "Professional Ayurvedic Therapies",
+        content: [
+          { type: "bullets", items: [
+            "<strong>Shirodhara:</strong> a traditional therapy in which warm medicated oil is poured in a gentle stream over the forehead. It is commonly used for stress and restlessness.",
+            "<strong>Panchakarma:</strong> cleansing therapies planned by a vaidya based on your individual needs.",
+            "<strong>Personalized plans:</strong> diet, daily routine, yoga and herbs are matched to your constitution (prakriti) and current imbalance.",
+            "At Balprada Ayurvedic Hospital &amp; Research Center, our team combines Ayurvedic consultation with yoga, naturopathy and meditation to support healthy lifestyle habits."
+          ]}
+        ]
+      },
+
+      {
+        heading: "When to See a Doctor",
+        content: [
+          { type: "bullets", items: [
+            "You have struggled to sleep for several weeks.",
+            "You snore loudly, gasp for breath at night or feel very sleepy during the day.",
+            "Poor sleep is affecting your mood, work or health.",
+            "You are on medication or have a chronic condition."
+          ]},
+          { type: "paragraph", text: "Visit Balprada for a personalized consultation. Free OPD is available on the 15th of every month. Book your appointment by phone or WhatsApp." },
+          { type: "paragraph", text: "🔗 <strong>Book a consultation:</strong> <a href='https://www.balpradaindia.com/contact' style='color:#2563eb;'>balpradaindia.com/contact</a>" }
+        ]
+      },
+
+      {
+        heading: "Key Takeaways",
+        content: [
+          { type: "bullets", items: [
+            "Sleep is a core pillar of health in Ayurveda.",
+            "A fixed bedtime, an early light dinner and a calm wind-down are the foundation.",
+            "Warm oil massage, gentle yoga and breathing practices ease restlessness.",
+            "Herbs should be taken only under professional guidance.",
+            "Persistent sleep problems need a proper medical review."
+          ]}
+        ]
+      }
+    ]
+  },
+
+  faqs: [
+    {
+      question: "How long do Ayurvedic sleep tips take to work?",
+      answer: "Many people notice small improvements within a couple of weeks of a consistent routine. Results vary from person to person."
+    },
+    {
+      question: "Can Ayurveda cure insomnia?",
+      answer: "Ayurveda offers routine, diet and therapies that may support better sleep. Long-lasting insomnia can have medical causes, so it needs proper evaluation."
+    },
+    {
+      question: "What is the best Ayurvedic drink before bed?",
+      answer: "Warm milk with a pinch of nutmeg or cardamom is traditional. Choose what suits your digestion and consult your doctor if unsure."
+    }
+  ],
+
+  metaTags: {
+    title: "Ayurvedic Tips for Better Sleep & Night Routine | Balprada",
+    description: "Struggling to sleep? Explore Ayurvedic tips for better sleep, from a calming evening routine and diet to herbs and oil massage, shared by Balprada's vaidyas.",
+    keywords: "Ayurvedic tips for better sleep, Ayurveda for sleep, natural sleep remedies, Ayurvedic night routine, nidra in Ayurveda, Ayurvedic remedies for insomnia, how to sleep better naturally, Vata imbalance and sleep, ashwagandha for sleep, brahmi for sleep, jatamansi, shankhapushpi, warm milk with nutmeg, abhyanga before bed, padabhyanga foot massage, shirodhara for sleep, yoga nidra, nadi shodhana pranayama, Ayurvedic bedtime routine, sleep hygiene Ayurveda, Panchakarma therapy, Balprada Ayurvedic hospital",
+    alternates: {
+      canonical: "https://www.balpradaindia.com/blog/ayurvedic-tips-for-better-sleep"
+    },
+    openGraph: {
+      type: "article",
+      url: "https://www.balpradaindia.com/blog/ayurvedic-tips-for-better-sleep",
+      title: "Ayurvedic Tips for Better Sleep & Night Routine | Balprada",
+      description: "Struggling to sleep? Explore Ayurvedic tips for better sleep, from a calming evening routine and diet to herbs and oil massage, shared by Balprada's vaidyas.",
+      images: [{ url: "/icon.png", width: 1200, height: 630, alt: "Ayurvedic Tips for Better Sleep & Night Routine — Balprada Ayurvedic Hospital" }]
+    },
+    twitter: {
+      card: "summary_large_image",
+      title: "Ayurvedic Tips for Better Sleep & Night Routine | Balprada",
+      description: "Struggling to sleep? Explore Ayurvedic tips for better sleep, from a calming evening routine and diet to herbs and oil massage, shared by Balprada's vaidyas.",
+      images: ["/icon.png"]
+    },
+    icons: { icon: "/icon.png" }
+  }
+},
+
+{
+  id: 28,
+  slug: "ayurvedic-habits-for-healthy-blood-sugar",
+  title: "Ayurvedic Habits for Healthy Blood Sugar Levels",
+  subtitle: "Discover Ayurvedic habits for healthy blood sugar, from mindful meals and movement to bitter foods and herbs, with guidance from Balprada's Ayurvedic doctors.",
+  category: "Ayurveda | Diet & Lifestyle",
+  author: "Balprada Ayurvedic Hospital Team",
+  date: "2026-12-02",
+  readTime: "9 min read",
+  image: "https://res.cloudinary.com/hiu9gggc/image/upload/v1796196964/ayurvedic-habits-for-healthy-blood-sugar.jpg",
+  content: "Ayurveda links blood sugar with daily habits. Learn Ayurvedic habits for healthy blood sugar: mindful meals, movement, bitter foods, herbs, sleep and regular monitoring.",
+  tags: [
+    "Ayurvedic Habits for Healthy Blood Sugar",
+    "Ayurveda for Blood Sugar",
+    "Ayurvedic Tips for Diabetes",
+    "Madhumeha in Ayurveda",
+    "Natural Ways to Manage Blood Sugar",
+    "Ayurvedic Diet for Diabetes",
+    "Bitter Foods for Blood Sugar",
+    "Karela and Jamun",
+    "Fenugreek Methi for Blood Sugar",
+    "Amla and Turmeric",
+    "Yoga for Blood Sugar",
+    "Pranayama for Diabetes",
+    "Post-Meal Walk",
+    "Mindful Eating Ayurveda",
+    "Ayurvedic Diabetes Care Moradabad",
+    "Balprada Ayurvedic Hospital"
+  ],
+
+  fullContent: {
+    introduction: "Blood sugar is shaped by what we eat, how we move, how we sleep and how we handle stress. Ayurveda has long described a condition resembling diabetes as madhumeha, and it puts daily habits at the center of care. This guide shares practical Ayurvedic habits for healthy blood sugar that you can build into everyday life.",
+
+    sections: [
+      
+
+      {
+        heading: "How Ayurveda Looks at Blood Sugar",
+        content: [
+          { type: "subheading", text: "The Ayurvedic View of Madhumeha" },
+          { type: "bullets", items: [
+            "Ayurveda links imbalanced blood sugar mainly with excess Kapha, weak digestive fire (agni) and a lifestyle with little movement and heavy, sweet, oily food.",
+            "The traditional approach is to improve digestion, reduce heaviness and encourage activity.",
+            "This is the classical framework. It is not a substitute for blood tests and a medical diagnosis."
+          ]},
+          { type: "subheading", text: "Why Habits Matter More Than Quick Fixes" },
+          { type: "bullets", items: [
+            "Blood sugar responds to patterns repeated over months, not to a single food or remedy.",
+            "Ayurveda focuses on routine (dinacharya), seasonal living and diet working together.",
+            "Small steps you can sustain beat dramatic changes you abandon after two weeks."
+          ]}
+        ]
+      },
+
+      {
+        heading: "Habit 1: Eat in a Blood-Sugar-Friendly Way",
+        content: [
+          { type: "subheading", text: "Build a Balanced Plate" },
+          { type: "bullets", items: [
+            "Fill half your plate with cooked non-starchy vegetables.",
+            "Add a moderate portion of whole grains such as millets, barley, jowar and bajra.",
+            "Include protein from dals, legumes and sprouts.",
+            "Use a small amount of good fats such as ghee in moderation, as advised by your doctor."
+          ]},
+          { type: "subheading", text: "Favor Bitter, Astringent and Pungent Tastes" },
+          { type: "bullets", items: [
+            "Ayurveda considers bitter and astringent tastes balancing for Kapha.",
+            "Examples include bitter gourd (karela), fenugreek leaves, leafy greens, and turmeric in cooking.",
+            "Include these as part of meals, not as a replacement for a balanced diet."
+          ]},
+          { type: "subheading", text: "Limit What Aggravates Imbalance" },
+          { type: "bullets", items: [
+            "Refined sugar, sweets and sugary drinks",
+            "Refined white flour, bakery items and fried snacks",
+            "Very heavy, oily or cold foods, especially late at night",
+            "Excess dairy sweets and packaged foods"
+          ]}
+        ]
+      },
+
+      {
+        heading: "Habit 2: Follow a Regular Eating Routine",
+        content: [
+          { type: "subheading", text: "Meal Timing" },
+          { type: "bullets", items: [
+            "Eat at fixed times each day so digestion settles into a rhythm.",
+            "Make lunch your main meal, when digestion is traditionally strongest.",
+            "Keep dinner light and finish it two to three hours before sleep."
+          ]},
+          { type: "subheading", text: "Avoid Constant Snacking" },
+          { type: "bullets", items: [
+            "Allow a gap between meals so that the previous meal can digest.",
+            "If you need a snack, choose roasted chana, a small handful of nuts or seasonal fruit as advised by your doctor.",
+            "Do not skip meals if you are on blood sugar medication. Check with your doctor about timing."
+          ]}
+        ]
+      },
+
+      {
+        heading: "Habit 3: Eat Mindfully",
+        content: [
+          { type: "bullets", items: [
+            "Sit down, away from screens, and eat slowly.",
+            "Chew each bite well. Digestion begins in the mouth.",
+            "Stop eating when you feel about three-quarters full.",
+            "Sip warm water during meals rather than very cold drinks.",
+            "Calm, unhurried eating supports digestion and helps you recognize fullness."
+          ]}
+        ]
+      },
+
+      {
+        heading: "Habit 4: Move Your Body Every Day",
+        content: [
+          { type: "subheading", text: "Walk After Meals" },
+          { type: "bullets", items: [
+            "A gentle 10 to 15 minute walk after meals is a simple habit many people find helpful.",
+            "It fits easily into daily life and needs no equipment."
+          ]},
+          { type: "subheading", text: "Regular Exercise and Yoga" },
+          { type: "bullets", items: [
+            "Aim for physical activity most days, as your doctor allows.",
+            "Ayurveda recommends exercise to the extent of half your capacity, until a light sweat appears on the forehead.",
+            "Yoga asanas often practised for metabolic health include Surya Namaskar, Trikonasana, Ardha Matsyendrasana, Bhujangasana and Dhanurasana.",
+            "Learn postures from a trained teacher, and avoid any pose that causes pain or dizziness."
+          ]}
+        ]
+      },
+
+      {
+        heading: "Habit 5: Manage Stress with Pranayama and Meditation",
+        content: [
+          { type: "subheading", text: "Why Stress Matters" },
+          { type: "bullets", items: [
+            "Ongoing stress can affect eating habits, sleep and overall wellbeing.",
+            "Ayurveda treats the mind and body as one system."
+          ]},
+          { type: "subheading", text: "Simple Calming Practices" },
+          { type: "bullets", items: [
+            "<strong>Nadi Shodhana (alternate nostril breathing):</strong> five minutes in the morning.",
+            "<strong>Bhramari (humming bee breath):</strong> helps ease a busy mind.",
+            "<strong>Meditation:</strong> ten minutes of quiet sitting daily.",
+            "If you have a heart or breathing condition, check with your doctor before pranayama."
+          ]}
+        ]
+      },
+
+      {
+        heading: "Habit 6: Prioritize Sleep and a Daily Routine",
+        content: [
+          { type: "bullets", items: [
+            "Go to bed at a consistent time and wake early, ideally close to sunrise.",
+            "Aim for restful, unbroken sleep. Poor sleep can affect appetite and energy.",
+            "Avoid long daytime naps, which Ayurveda associates with Kapha aggravation.",
+            "Keep a regular schedule for meals, exercise and rest."
+          ]}
+        ]
+      },
+
+      {
+        heading: "Habit 7: Include Traditional Herbs and Spices Wisely",
+        content: [
+          { type: "subheading", text: "Commonly Used in Ayurveda" },
+          { type: "bullets", items: [
+            "<strong>Methi (fenugreek) seeds:</strong> a traditional kitchen staple.",
+            "<strong>Karela (bitter gourd) and jamun:</strong> often included in a diabetic-friendly diet.",
+            "<strong>Amla (Indian gooseberry):</strong> valued as a rasayana.",
+            "<strong>Turmeric and cinnamon:</strong> used regularly in Indian cooking.",
+            "<strong>Gudmar (gymnema):</strong> a well-known herb in traditional practice."
+          ]},
+          { type: "subheading", text: "Safety First" },
+          { type: "bullets", items: [
+            "Herbs and supplements can interact with diabetes medication and may lower blood sugar too much.",
+            "Do not take herbal products on your own if you use insulin or tablets for blood sugar.",
+            "Pregnant women and people with kidney, liver or other conditions need individual advice.",
+            "A qualified vaidya can decide what suits your constitution (prakriti) and your medical history."
+          ]}
+        ]
+      },
+
+      {
+        heading: "Habit 8: Monitor and Follow Up",
+        content: [
+          { type: "bullets", items: [
+            "Ayurvedic habits work best alongside regular checks, not instead of them.",
+            "Keep track of fasting and post-meal blood sugar as advised by your doctor.",
+            "Get periodic blood tests such as HbA1c and lipid profile.",
+            "Report new symptoms promptly, such as unusual thirst, frequent urination, blurred vision or slow-healing wounds.",
+            "At Balprada, our in-house pathology lab supports testing as part of a complete review."
+          ]}
+        ]
+      },
+
+      {
+        heading: "Sample Daily Routine",
+        content: [
+          { type: "subheading", text: "Morning" },
+          { type: "bullets", items: [
+            "Wake near sunrise and drink warm water.",
+            "Practise yoga and pranayama for 20 to 30 minutes.",
+            "Have a light, balanced breakfast."
+          ]},
+          { type: "subheading", text: "Afternoon" },
+          { type: "bullets", items: [
+            "Eat your main meal at midday, with vegetables, whole grains and dal.",
+            "Take a short walk after eating."
+          ]},
+          { type: "subheading", text: "Evening and Night" },
+          { type: "bullets", items: [
+            "Have a light early dinner.",
+            "Walk gently for 10 to 15 minutes.",
+            "Wind down without screens and sleep on time."
+          ]}
+        ]
+      },
+
+      {
+        heading: "Personalized Guidance at Balprada",
+        content: [
+          { type: "bullets", items: [
+            "Every person&#39;s constitution, health history and medication are different, so a general list only goes so far.",
+            "At Balprada Ayurvedic Hospital &amp; Research Center, Moradabad, our doctors offer consultations for diabetes and thyroid care, with diet, lifestyle, yoga and therapy plans.",
+            "Explore our organic food range for wholesome ingredients.",
+            "Free OPD is available on the 15th of every month. Book an appointment by phone or WhatsApp."
+          ]},
+          { type: "paragraph", text: "🔗 <strong>Book a consultation:</strong> <a href='https://www.balpradaindia.com/contact' style='color:#2563eb;'>balpradaindia.com/contact</a>" }
+        ]
+      },
+
+      {
+        heading: "Key Takeaways",
+        content: [
+          { type: "bullets", items: [
+            "Ayurveda focuses on daily habits: balanced food, regular timing, movement, stress care and good sleep.",
+            "Bitter, astringent foods and whole grains feature strongly in traditional guidance.",
+            "Herbs should only be used under professional supervision.",
+            "Keep monitoring your blood sugar and follow your doctor&#39;s advice."
+          ]}
+        ]
+      }
+    ]
+  },
+
+  faqs: [
+    {
+      question: "Can Ayurvedic habits replace diabetes medicine?",
+      answer: "No. These habits complement medical treatment. Never stop or reduce medicines without your doctor's guidance."
+    },
+    {
+      question: "How soon can I expect results?",
+      answer: "Results differ from person to person. Consistency over weeks and months, along with regular monitoring, matters most."
+    },
+    {
+      question: "Is it safe to take karela or methi juice with my tablets?",
+      answer: "Not always. They may change how your medication works. Ask your doctor first."
+    }
+  ],
+
+  metaTags: {
+    title: "Ayurvedic Habits for Healthy Blood Sugar Levels | Balprada",
+    description: "Discover Ayurvedic habits for healthy blood sugar, from mindful meals and movement to bitter foods and herbs, with guidance from Balprada's Ayurvedic doctors.",
+    keywords: "Ayurvedic habits for healthy blood sugar, Ayurveda for blood sugar, Ayurvedic tips for diabetes, madhumeha in Ayurveda, natural ways to manage blood sugar, Ayurvedic diet for diabetes, Ayurvedic lifestyle for diabetes, bitter foods for blood sugar, karela and jamun, fenugreek methi for blood sugar, amla and turmeric, cinnamon for blood sugar, gudmar gymnema, yoga for blood sugar, pranayama for diabetes, post-meal walk, mindful eating Ayurveda, low glycemic Ayurvedic foods, healthy blood sugar levels, Ayurvedic diabetes care Moradabad, diabetes and thyroid care, Balprada Ayurvedic hospital",
+    alternates: {
+      canonical: "https://www.balpradaindia.com/blog/ayurvedic-habits-for-healthy-blood-sugar"
+    },
+    openGraph: {
+      type: "article",
+      url: "https://www.balpradaindia.com/blog/ayurvedic-habits-for-healthy-blood-sugar",
+      title: "Ayurvedic Habits for Healthy Blood Sugar Levels | Balprada",
+      description: "Discover Ayurvedic habits for healthy blood sugar, from mindful meals and movement to bitter foods and herbs, with guidance from Balprada's Ayurvedic doctors.",
+      images: [{ url: "/icon.png", width: 1200, height: 630, alt: "Ayurvedic Habits for Healthy Blood Sugar Levels — Balprada Ayurvedic Hospital" }]
+    },
+    twitter: {
+      card: "summary_large_image",
+      title: "Ayurvedic Habits for Healthy Blood Sugar Levels | Balprada",
+      description: "Discover Ayurvedic habits for healthy blood sugar, from mindful meals and movement to bitter foods and herbs, with guidance from Balprada's Ayurvedic doctors.",
+      images: ["/icon.png"]
+    },
+    icons: { icon: "/icon.png" }
+  }
+},
+
+{
+  id: 29,
+  slug: "dos-and-donts-during-ayurvedic-treatment",
+  title: "Dos and Don'ts for Patients During Ayurvedic Treatment",
+  subtitle: "Starting Ayurvedic treatment? Learn the key dos and don'ts for patients, from diet and medicines to routine and follow-ups, with guidance from Balprada.",
+  category: "Ayurveda | Patient Care",
+  author: "Balprada Ayurvedic Hospital Team",
+  date: "2026-12-02",
+  readTime: "8 min read",
+  image: "https://res.cloudinary.com/hiu9gggc/image/upload/v1796197033/dos-and-donts-during-ayurvedic-treatment.jpg",
+  content: "Starting Ayurvedic treatment? Learn the key dos and don'ts for patients, from diet and medicines to daily routine, Panchakarma preparation and follow-ups.",
+  tags: [
+    "Dos and Don'ts During Ayurvedic Treatment",
+    "Ayurvedic Treatment Guidelines",
+    "Ayurvedic Treatment Precautions",
+    "Pathya and Apathya",
+    "What to Avoid During Ayurvedic Treatment",
+    "Foods to Avoid During Ayurvedic Treatment",
+    "Ayurvedic Medicine Rules",
+    "How to Take Ayurvedic Medicines",
+    "Ayurvedic Treatment and Allopathic Medicines",
+    "Ayurvedic Follow-Up Consultation",
+    "Panchakarma Preparation",
+    "Panchakarma Dos and Don'ts",
+    "Ayurvedic Ashram Stay",
+    "Ayurvedic Hospital in Moradabad",
+    "Free OPD Ayurveda",
+    "Balprada Ayurvedic Hospital"
+  ],
+
+  fullContent: {
+    introduction: "Ayurvedic treatment is more than taking medicines. It combines diet, daily routine, therapies and regular follow-up. The results you see depend a great deal on how well you follow your vaidya&#39;s guidance. This guide covers the key dos and don'ts during Ayurvedic treatment so you can get the most from your care. Your own doctor&#39;s instructions always come first. Treat this article as general guidance.",
+
+    sections: [
+      
+
+      {
+        heading: "Understanding the Ayurvedic Approach to Treatment",
+        content: [
+          { type: "subheading", text: "Treatment Works with Lifestyle" },
+          { type: "bullets", items: [
+            "Ayurveda looks at your constitution (prakriti), digestion (agni) and daily habits, not only your symptoms.",
+            "Treatment plans commonly combine herbal medicines, dietary advice, yoga and, where suitable, therapies such as Panchakarma."
+          ]},
+          { type: "subheading", text: "Patience and Consistency Matter" },
+          { type: "bullets", items: [
+            "Ayurvedic care is generally gradual and long-term, especially for chronic conditions.",
+            "Improvement varies from person to person and cannot be guaranteed.",
+            "Steady habits over weeks and months matter more than short bursts of effort."
+          ]}
+        ]
+      },
+
+      {
+        heading: "The Dos: What to Follow During Treatment",
+        content: [
+          { type: "subheading", text: "Do Be Open with Your Doctor" },
+          { type: "bullets", items: [
+            "Share your full medical history, including past illnesses, surgeries and allergies.",
+            "Tell your vaidya about all medicines you take, including allopathic tablets, insulin, supplements and home remedies.",
+            "Bring your latest reports, prescriptions and test results to every visit.",
+            "Mention pregnancy, breastfeeding or any planned surgery."
+          ]},
+          { type: "subheading", text: "Do Take Medicines Exactly as Prescribed" },
+          { type: "bullets", items: [
+            "Follow the dose, timing and form advised, such as before or after food, or with warm water or honey.",
+            "Do not skip doses, and do not stop early because you feel better.",
+            "Store medicines in a cool, dry place, away from children.",
+            "Ask for clarification if any instruction is unclear."
+          ]},
+          { type: "subheading", text: "Do Follow Your Prescribed Diet (Pathya)" },
+          { type: "bullets", items: [
+            "Eat fresh, warm, simply cooked meals at regular times.",
+            "Choose foods your vaidya recommends for your condition and season.",
+            "Drink warm or room-temperature water, unless advised otherwise.",
+            "Eat mindfully, chew well and stop when about three-quarters full.",
+            "Choose fresh, wholesome ingredients. Seasonal vegetables, whole grains and dals are common foundations."
+          ]},
+          { type: "subheading", text: "Do Keep a Regular Daily Routine" },
+          { type: "bullets", items: [
+            "Wake and sleep at consistent times, ideally with an early bedtime.",
+            "Keep meals at fixed times, with a light dinner.",
+            "Maintain regular bowel habits and drink enough fluids.",
+            "Aim for restful sleep of around seven to eight hours."
+          ]},
+          { type: "subheading", text: "Do Include Gentle Movement, Yoga and Meditation" },
+          { type: "bullets", items: [
+            "Walk daily and practise yoga or pranayama as recommended for your condition.",
+            "Meditate for a few minutes to ease stress.",
+            "Choose gentle activities and avoid overexertion, especially if you are unwell or recovering."
+          ]},
+          { type: "subheading", text: "Do Attend Follow-Ups and Get Tests Done" },
+          { type: "bullets", items: [
+            "Treatment plans are reviewed and adjusted at follow-up visits.",
+            "Complete the pathology tests your doctor suggests so progress can be tracked.",
+            "Keep a simple diary of symptoms, appetite, sleep and energy to share with your doctor."
+          ]},
+          { type: "subheading", text: "Do Report Changes Promptly" },
+          { type: "bullets", items: [
+            "Contact your doctor if you notice new symptoms, discomfort or a worsening of your condition.",
+            "Seek emergency medical care immediately for severe symptoms such as chest pain, breathlessness, severe bleeding or sudden weakness."
+          ]}
+        ]
+      },
+
+      {
+        heading: "The Don'ts: What to Avoid During Treatment",
+        content: [
+          { type: "subheading", text: "Don't Stop or Change Other Medicines on Your Own" },
+          { type: "bullets", items: [
+            "Never stop or reduce allopathic medicines, such as those for blood pressure, diabetes, heart or kidney conditions, unless your doctor tells you to.",
+            "If you wish to combine treatments, tell all your doctors so they can coordinate your care."
+          ]},
+          { type: "subheading", text: "Don't Self-Medicate or Mix Remedies" },
+          { type: "bullets", items: [
+            "Avoid adding herbs, supplements or home remedies without checking with your vaidya.",
+            "Do not share your medicines with others or use leftover medicines from past prescriptions.",
+            "Beware of unverified online cures and social media advice."
+          ]},
+          { type: "subheading", text: "Don't Ignore Dietary Restrictions" },
+          { type: "bullets", items: [
+            "Avoid foods your doctor has asked you to skip, which may include very oily, fried, spicy, stale or heavily processed items depending on your condition.",
+            "Avoid known incompatible food combinations such as milk with fish, where your vaidya has advised against them.",
+            "Limit excess sugar, salt and packaged foods.",
+            "Avoid eating when you are not hungry, and avoid late-night heavy meals."
+          ]},
+          { type: "subheading", text: "Don't Use Alcohol, Tobacco or Intoxicants" },
+          { type: "bullets", items: [
+            "Alcohol, smoking and tobacco can work against treatment and affect your health.",
+            "Ask your doctor for support if quitting feels difficult."
+          ]},
+          { type: "subheading", text: "Don't Disturb Your Sleep and Routine" },
+          { type: "bullets", items: [
+            "Avoid staying up late, irregular sleep and long daytime naps unless advised.",
+            "Limit late-night screen time.",
+            "Do not suppress natural urges such as hunger, thirst, sleep or the need to pass stool or urine."
+          ]},
+          { type: "subheading", text: "Don't Overexert or Stress Excessively" },
+          { type: "bullets", items: [
+            "Avoid intense exercise, extreme fasting or crash diets unless your doctor approves them.",
+            "Try to avoid prolonged stress, anger and worry. Mental calm is part of recovery."
+          ]},
+          { type: "subheading", text: "Don't Expect Overnight Results" },
+          { type: "bullets", items: [
+            "Do not judge treatment after only a few days.",
+            "Don't switch treatments repeatedly out of impatience. Discuss concerns with your doctor first."
+          ]}
+        ]
+      },
+
+      {
+        heading: "Special Guidance for Panchakarma and Ashram Stay",
+        content: [
+          { type: "subheading", text: "Before Therapy" },
+          { type: "bullets", items: [
+            "Follow any preparation steps, such as specific diet or oil therapies, exactly as advised.",
+            "Arrive with your reports and a list of current medicines."
+          ]},
+          { type: "subheading", text: "During and After Therapy" },
+          { type: "bullets", items: [
+            "Rest as advised and avoid cold exposure, heavy food and strenuous activity.",
+            "Follow the post-therapy diet carefully. It is an important part of the treatment.",
+            "Respect the schedule and rules of the ashram, including meal, therapy and rest timings.",
+            "Follow your doctor&#39;s advice on when to resume normal activities."
+          ]}
+        ]
+      },
+
+      {
+        heading: "Guidance for Patients with Serious or Chronic Conditions",
+        content: [
+          { type: "bullets", items: [
+            "If you have conditions such as diabetes, kidney or liver disease, heart problems or cancer, continue your regular medical treatment and follow-ups.",
+            "Ayurvedic care should complement your medical care and should be coordinated with your treating doctors.",
+            "Do not delay or avoid urgent medical care for any serious symptom.",
+            "Be wary of any claim that promises a guaranteed cure."
+          ]}
+        ]
+      },
+
+      {
+        heading: "A Simple Checklist Before Each Visit",
+        content: [
+          { type: "bullets", items: [
+            "List your symptoms and any changes since the last visit.",
+            "Note questions about diet, medicines or routine.",
+            "Carry all reports, prescriptions and medicine strips.",
+            "Be honest about what you could and could not follow."
+          ]}
+        ]
+      },
+
+      {
+        heading: "Begin Your Care at Balprada",
+        content: [
+          { type: "bullets", items: [
+            "At Balprada Ayurvedic Hospital &amp; Research Center, Moradabad, our doctors guide patients through consultation, treatment and follow-up.",
+            "Our facilities include Panchakarma, yoga, naturopathy, a pathology lab and ashram-based care.",
+            "Free OPD is available on the 15th of every month. Book an appointment by phone or WhatsApp."
+          ]},
+          { type: "paragraph", text: "🔗 <strong>Book a consultation:</strong> <a href='https://www.balpradaindia.com/contact' style='color:#2563eb;'>balpradaindia.com/contact</a>" }
+        ]
+      },
+
+      {
+        heading: "Key Takeaways",
+        content: [
+          { type: "bullets", items: [
+            "Be honest and open with your doctor about your health and medicines.",
+            "Follow your medicine schedule, diet and routine consistently.",
+            "Do not stop other medicines or self-medicate without advice.",
+            "Avoid alcohol, tobacco, irregular sleep and unhealthy eating habits.",
+            "Attend follow-ups and report changes early."
+          ]}
+        ]
+      }
+    ]
+  },
+
+  faqs: [
+    {
+      question: "Can I take allopathic medicines during Ayurvedic treatment?",
+      answer: "Many people do, but you must tell your doctors about everything you take. Never stop prescribed medicines without medical advice."
+    },
+    {
+      question: "What if I accidentally eat something I was told to avoid?",
+      answer: "Don't panic. Return to your regular plan with the next meal, and tell your doctor if you feel unwell."
+    },
+    {
+      question: "How long does Ayurvedic treatment take?",
+      answer: "It depends on your condition, its duration and your response. Your vaidya will review progress at follow-ups."
+    }
+  ],
+
+  metaTags: {
+    title: "Dos and Don'ts for Patients During Ayurvedic Treatment",
+    description: "Starting Ayurvedic treatment? Learn the key dos and don'ts for patients, from diet and medicines to routine and follow-ups, with guidance from Balprada.",
+    keywords: "dos and don'ts during Ayurvedic treatment, Ayurvedic treatment guidelines, Ayurvedic treatment precautions, Ayurvedic diet dos and don'ts, pathya and apathya, what to avoid during Ayurvedic treatment, foods to avoid during Ayurvedic treatment, Ayurvedic medicine rules, how to take Ayurvedic medicines, Ayurvedic treatment and allopathic medicines, Ayurvedic treatment results, Ayurvedic follow-up consultation, Ayurvedic lifestyle tips for patients, Panchakarma preparation, Panchakarma dos and don'ts, Ayurvedic ashram stay, Ayurvedic patient care, Ayurvedic doctor consultation, Ayurvedic hospital in Moradabad, free OPD Ayurveda, Ayurvedic daily routine, Balprada Ayurvedic hospital",
+    alternates: {
+      canonical: "https://www.balpradaindia.com/blog/dos-and-donts-during-ayurvedic-treatment"
+    },
+    openGraph: {
+      type: "article",
+      url: "https://www.balpradaindia.com/blog/dos-and-donts-during-ayurvedic-treatment",
+      title: "Dos and Don'ts for Patients During Ayurvedic Treatment",
+      description: "Starting Ayurvedic treatment? Learn the key dos and don'ts for patients, from diet and medicines to routine and follow-ups, with guidance from Balprada.",
+      images: [{ url: "/icon.png", width: 1200, height: 630, alt: "Dos and Don'ts for Patients During Ayurvedic Treatment — Balprada Ayurvedic Hospital" }]
+    },
+    twitter: {
+      card: "summary_large_image",
+      title: "Dos and Don'ts for Patients During Ayurvedic Treatment",
+      description: "Starting Ayurvedic treatment? Learn the key dos and don'ts for patients, from diet and medicines to routine and follow-ups, with guidance from Balprada.",
+      images: ["/icon.png"]
+    },
+    icons: { icon: "/icon.png" }
+  }
+},
+
+{
+  id: 29,
+  slug: "panchakarma-5-therapies-explained",
+  title: "Panchakarma: 5 Therapies Explained Step by Step",
+  subtitle: "Discover Panchakarma in Ayurveda: Vamana, Virechana, Basti, Nasya and Raktamokshana explained step by step, with preparation, safety tips and aftercare.",
+  category: "Ayurveda | Panchakarma",
+  author: "Balprada Ayurvedic Hospital Team",
+  date: "2026-12-02",
+  readTime: "9 min read",
+  image: "https://res.cloudinary.com/hiu9gggc/image/upload/v1796197107/panchakarma-5-therapies-explained.jpg",
+  content: "Panchakarma means five actions. Understand its three stages, the five therapies (Vamana, Virechana, Basti, Nasya, Raktamokshana) step by step, plus safety and aftercare.",
+  tags: [
+    "Panchakarma",
+    "Panchakarma Therapy",
+    "Panchakarma Treatment Explained",
+    "5 Therapies of Panchakarma",
+    "Panchakarma Step by Step",
+    "Panchakarma in Ayurveda",
+    "Panchakarma Procedure",
+    "Vamana Therapy",
+    "Virechana Therapy",
+    "Basti Therapy",
+    "Nasya Therapy",
+    "Raktamokshana",
+    "Purvakarma",
+    "Snehana and Swedana",
+    "Paschat Karma",
+    "Panchakarma Detox",
+    "Panchakarma Benefits",
+    "Panchakarma Diet",
+    "Panchakarma Precautions",
+    "Panchakarma Treatment in Moradabad",
+    "Ayurvedic Detox Therapy",
+    "Balprada Ayurvedic Hospital"
+  ],
+
+  fullContent: {
+    introduction: "Panchakarma is one of Ayurveda&#39;s best-known approaches to cleansing and rebalancing the body. The name means five actions. It refers to five main therapies, planned and supervised by a qualified vaidya. This guide explains the 5 therapies of Panchakarma step by step, along with preparation, aftercare and safety points. Panchakarma is a medical procedure and must be done under professional guidance. It is not a do-it-yourself detox.",
+
+    sections: [
+      
+
+      {
+        heading: "What Is Panchakarma?",
+        content: [
+          { type: "subheading", text: "The Ayurvedic Idea Behind It" },
+          { type: "bullets", items: [
+            "Ayurveda describes health as balance among the doshas (Vata, Pitta and Kapha), healthy digestion (agni) and the removal of waste (mala).",
+            "Panchakarma aims to help the body release accumulated toxins, known as ama, and restore this balance.",
+            "Treatment is planned according to your constitution (prakriti), current imbalance, age, strength and season."
+          ]},
+          { type: "subheading", text: "The Three Stages of Panchakarma" },
+          { type: "bullets", items: [
+            "<strong>Purvakarma (preparation):</strong> prepares the body for the main therapy.",
+            "<strong>Pradhanakarma (main therapy):</strong> one or more of the five core therapies.",
+            "<strong>Paschat karma (aftercare):</strong> diet and routine to restore digestion and strength gradually."
+          ]}
+        ]
+      },
+
+      {
+        heading: "Stage 1: Purvakarma, Preparing the Body",
+        content: [
+          { type: "subheading", text: "Snehana (Oleation)" },
+          { type: "bullets", items: [
+            "Medicated ghee or oil is taken internally in gradually increasing doses, and oil massage is applied externally.",
+            "The purpose is to loosen and mobilize toxins and soften the tissues.",
+            "It usually lasts several days and is guided closely by your doctor."
+          ]},
+          { type: "subheading", text: "Swedana (Sudation)" },
+          { type: "bullets", items: [
+            "After oil massage, mild steam or heat is applied to induce sweating.",
+            "It is traditionally used to help move loosened toxins toward the digestive tract.",
+            "Avoid cold exposure and stay warm afterward."
+          ]},
+          { type: "subheading", text: "Preparation Tips" },
+          { type: "bullets", items: [
+            "Eat light, easily digestible meals as advised.",
+            "Rest well and avoid stress.",
+            "Disclose all medicines and health conditions before starting."
+          ]}
+        ]
+      },
+
+      {
+        heading: "Stage 2: The Five Therapies of Panchakarma",
+        content: [
+          { type: "subheading", text: "1. Vamana (Therapeutic Emesis)" },
+          { type: "bullets", items: [
+            "<strong>Traditional purpose:</strong> associated with removing excess Kapha, often considered for respiratory, skin and certain metabolic concerns.",
+            "<strong>Step 1:</strong> complete snehana and swedana as prescribed.",
+            "<strong>Step 2:</strong> take a Kapha-pacifying diet the day before.",
+            "<strong>Step 3:</strong> on the day, take prescribed herbal preparations under supervision.",
+            "<strong>Step 4:</strong> therapeutic emesis is induced and monitored by the care team.",
+            "<strong>Step 5:</strong> rest follows, and a gradual diet is introduced.",
+            "<strong>Who may not be suited:</strong> pregnant women, the very young or elderly, weak patients and people with certain heart conditions. Your vaidya decides suitability."
+          ]},
+          { type: "subheading", text: "2. Virechana (Therapeutic Purgation)" },
+          { type: "bullets", items: [
+            "<strong>Traditional purpose:</strong> associated with clearing excess Pitta from the liver and digestive tract.",
+            "<strong>Step 1:</strong> snehana and swedana prepare the body.",
+            "<strong>Step 2:</strong> a prescribed herbal purgative is given in the morning.",
+            "<strong>Step 3:</strong> bowel movements are monitored for the expected pattern.",
+            "<strong>Step 4:</strong> you rest and follow a light, gradual diet afterward.",
+            "<strong>Who may not be suited:</strong> pregnant women, people with severe weakness, diarrhea or certain bleeding or digestive conditions."
+          ]},
+          { type: "subheading", text: "3. Basti (Medicated Enema)" },
+          { type: "bullets", items: [
+            "<strong>Traditional purpose:</strong> considered the main therapy for Vata imbalance, often used in joint, nerve and digestive concerns.",
+            "<strong>Type – Anuvasana basti:</strong> uses medicated oil.",
+            "<strong>Type – Niruha (Asthapana) basti:</strong> uses herbal decoctions.",
+            "<strong>Step 1:</strong> abhyanga and swedana are done first.",
+            "<strong>Step 2:</strong> the prescribed medicated liquid is administered by trained staff.",
+            "<strong>Step 3:</strong> you rest briefly, and the liquid is expelled naturally.",
+            "<strong>Step 4:</strong> courses are often given over several days in a planned sequence.",
+            "<strong>Who may not be suited:</strong> those with certain bowel, rectal or bleeding conditions, and anyone your doctor advises against it."
+          ]},
+          { type: "subheading", text: "4. Nasya (Nasal Administration)" },
+          { type: "bullets", items: [
+            "<strong>Traditional purpose:</strong> used for conditions of the head, neck, sinuses and nose.",
+            "<strong>Step 1:</strong> gentle massage and mild steam are applied to the face, head and neck.",
+            "<strong>Step 2:</strong> medicated oil or herbal drops are placed in the nostrils while you lie back.",
+            "<strong>Step 3:</strong> you breathe gently and rest.",
+            "<strong>Step 4:</strong> gargling with warm water may follow.",
+            "<strong>Who may not be suited:</strong> during acute fever, active colds or infection, pregnancy, and right after a heavy meal."
+          ]},
+          { type: "subheading", text: "5. Raktamokshana (Bloodletting)" },
+          { type: "bullets", items: [
+            "<strong>Traditional purpose:</strong> used in selected cases linked to Pitta and blood imbalance, such as certain skin conditions.",
+            "<strong>How it is done:</strong> methods vary and are carried out only by trained practitioners in a clean, controlled setting.",
+            "<strong>Important:</strong> this is used selectively, depends on the doctor&#39;s judgment and is not suitable for everyone, particularly those with anemia, bleeding disorders or weakness.",
+          ]}
+        ]
+      },
+
+      {
+        heading: "Stage 3: Paschat Karma, Recovery and Aftercare",
+        content: [
+          { type: "subheading", text: "Samsarjana Krama (Gradual Diet)" },
+          { type: "bullets", items: [
+            "After therapy, digestion is delicate and needs to be rebuilt.",
+            "You usually start with thin rice water or gruel, then move to soft khichdi and lightly cooked meals over several days.",
+            "Following this stage carefully is a key part of the treatment."
+          ]},
+          { type: "subheading", text: "Lifestyle After Panchakarma" },
+          { type: "bullets", items: [
+            "Rest and avoid strenuous exercise, travel or long exposure to cold.",
+            "Avoid heavy, oily, spicy, stale or processed food.",
+            "Keep a regular sleep schedule and manage stress.",
+            "Return to your usual routine only as your doctor advises."
+          ]}
+        ]
+      },
+
+      {
+        heading: "Possible Benefits Associated with Panchakarma",
+        content: [
+          { type: "bullets", items: [
+            "People often report feeling lighter and more refreshed.",
+            "It is traditionally used to support digestion, comfort and a sense of balance.",
+            "It is often combined with diet, yoga and herbal medicines for long-term lifestyle support.",
+            "Results vary, and Panchakarma is not a cure-all or a guarantee of outcomes."
+          ]}
+        ]
+      },
+
+      {
+        heading: "Safety and Precautions",
+        content: [
+          { type: "bullets", items: [
+            "Always take Panchakarma under a qualified Ayurvedic doctor in a facility with trained staff.",
+            "Not everyone is suitable. Pregnancy, severe weakness, certain heart, bleeding or digestive conditions, and recent surgery need careful assessment.",
+            "Do not stop prescribed medicines for conditions such as diabetes, blood pressure or heart disease without your doctor&#39;s advice.",
+            "Report discomfort, dizziness, severe weakness or unusual symptoms immediately.",
+            "Medical tests before therapy help your doctor confirm that treatment is appropriate."
+          ]}
+        ]
+      },
+
+      {
+        heading: "How to Prepare for Your Panchakarma Program",
+        content: [
+          { type: "bullets", items: [
+            "Book a consultation first so your vaidya can plan your program.",
+            "Bring your reports, prescriptions and medicine list.",
+            "Plan enough rest time and arrange leave from work.",
+            "Follow the diet and routine advice given before and after therapy.",
+            "Ask questions. A good care team will explain each step."
+          ]}
+        ]
+      },
+
+      {
+        heading: "Experience Panchakarma at Balprada",
+        content: [
+          { type: "bullets", items: [
+            "At Balprada Ayurvedic Hospital &amp; Research Center, Moradabad, Panchakarma is part of our wider care, alongside yoga, naturopathy and a pathology lab.",
+            "Our doctors begin with a thorough consultation to see whether Panchakarma suits you.",
+            "Ashram-based stays offer a calm space for rest and recovery.",
+            "Free OPD is available on the 15th of every month. Book an appointment by phone or WhatsApp."
+          ]},
+          { type: "paragraph", text: "🔗 <strong>Book a consultation:</strong> <a href='https://www.balpradaindia.com/contact' style='color:#2563eb;'>balpradaindia.com/contact</a>" }
+        ]
+      },
+
+      {
+        heading: "Key Takeaways",
+        content: [
+          { type: "bullets", items: [
+            "Panchakarma has three stages: preparation, the five main therapies and aftercare.",
+            "The five therapies are Vamana, Virechana, Basti, Nasya and Raktamokshana.",
+            "Treatment is personalized and always needs expert supervision.",
+            "Aftercare diet and rest are as important as the therapy itself."
+          ]}
+        ]
+      }
+    ]
+  },
+
+  faqs: [
+    {
+      question: "How long does Panchakarma take?",
+      answer: "Duration depends on your condition and the therapies chosen. Your vaidya will plan this after consultation."
+    },
+    {
+      question: "Is Panchakarma painful?",
+      answer: "Most steps are gentle. Some procedures can cause temporary discomfort, and the team will guide you through them."
+    },
+    {
+      question: "Can I do Panchakarma at home?",
+      answer: "No. These therapies need professional assessment, supervision and aftercare."
+    }
+  ],
+
+  metaTags: {
+    title: "Panchakarma: 5 Therapies Explained Step by Step | Balprada",
+    description: "Discover Panchakarma in Ayurveda: Vamana, Virechana, Basti, Nasya and Raktamokshana explained step by step, with preparation, safety tips and aftercare.",
+    keywords: "Panchakarma, Panchakarma therapy, Panchakarma treatment explained, 5 therapies of Panchakarma, Panchakarma step by step, Panchakarma in Ayurveda, Panchakarma procedure, Vamana therapy, Virechana therapy, Basti therapy, Nasya therapy, Raktamokshana, Purvakarma, Snehana and Swedana, Paschat karma, Panchakarma detox, Panchakarma benefits, Panchakarma diet, Panchakarma precautions, Panchakarma treatment in Moradabad, Ayurvedic detox therapy, Balprada Ayurvedic hospital",
+    alternates: {
+      canonical: "https://www.balpradaindia.com/blog/panchakarma-5-therapies-explained"
+    },
+    openGraph: {
+      type: "article",
+      url: "https://www.balpradaindia.com/blog/panchakarma-5-therapies-explained",
+      title: "Panchakarma: 5 Therapies Explained Step by Step | Balprada",
+      description: "Discover Panchakarma in Ayurveda: Vamana, Virechana, Basti, Nasya and Raktamokshana explained step by step, with preparation, safety tips and aftercare.",
+      images: [{ url: "/icon.png", width: 1200, height: 630, alt: "Panchakarma: 5 Therapies Explained Step by Step — Balprada Ayurvedic Hospital" }]
+    },
+    twitter: {
+      card: "summary_large_image",
+      title: "Panchakarma: 5 Therapies Explained Step by Step | Balprada",
+      description: "Discover Panchakarma in Ayurveda: Vamana, Virechana, Basti, Nasya and Raktamokshana explained step by step, with preparation, safety tips and aftercare.",
       images: ["/icon.png"]
     },
     icons: { icon: "/icon.png" }
