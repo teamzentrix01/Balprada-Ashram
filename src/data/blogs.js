@@ -7829,7 +7829,7 @@ export const blogs = [
     openGraph: {
       type: "article",
       url: "https://www.balpradaindia.com/blog/panchakarma-5-therapies-explained",
-      title: "Panchakarma: 5 Therapies Explained Step by Step | Balprada",
+      title: "Panchakarma: 5 Therapies Explained Step by Step | Balprada India",
       description: "Discover Panchakarma in Ayurveda: Vamana, Virechana, Basti, Nasya and Raktamokshana explained step by step, with preparation, safety tips and aftercare.",
       images: [{ url: "/icon.png", width: 1200, height: 630, alt: "Panchakarma: 5 Therapies Explained Step by Step — Balprada Ayurvedic Hospital" }]
     },
